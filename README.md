@@ -38,10 +38,7 @@ My goal is to build software that is simple, reliable, and impactful while growi
 Python
 </td>
 
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" width="50"/><br>
-C++
-</td>
+
 </tr>
 </table>
 
